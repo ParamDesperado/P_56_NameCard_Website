@@ -78,23 +78,20 @@ README.txt
 ------------------
 
 Render:
-    - ✅ Connect GitHub repo
-    - 💻 Start command: gunicorn server:app
+- ✅ Connect GitHub repo
+- 💻 Start command: gunicorn server:app
 
 Railway:
-    - 🚂 Auto-detects Flask
-    - ⚡ Fast deploy and free tier available
-
-GitHub Pages:
-    - ❌ Only works for static sites (Flask backend cannot run)
+- 🚂 Auto-detects Flask
+- ⚡ Fast deploy and free tier available
 -------------------------------------------------------------------
 
 🤝 Social Profiles Used in Website
 -------------------------------
 
-🐙GitHub:    https://github.com/ParamDesperado
-💼LinkedIn:  https://www.linkedin.com/in/param-sangani-974b391a5/
-📸Instagram: https://instagram.com/param.js
+- 🐙GitHub:    https://github.com/ParamDesperado
+- 💼LinkedIn:  https://www.linkedin.com/in/param-sangani-974b391a5/
+- 📸Instagram: https://instagram.com/param.js
 
 -------------------------------------------------------------------
 
